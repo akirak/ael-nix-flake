@@ -26,5 +26,7 @@
           };
         }
       );
+
+      checks = eachSystem (system: _pkgs: inputs.self.packages.${system});
     };
 }
