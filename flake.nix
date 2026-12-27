@@ -25,7 +25,23 @@
             version = "0.3.0";
           };
 
-          ael-skills = pkgs.copyPathToStore (inputs.ael + "/skills");
+          ael-skills = pkgs.stdenvNoCC.mkDerivation {
+            pname = "ael-skills";
+            version = "0.3.0";
+            src = inputs.ael + "/skills";
+
+            dontConfigure = true;
+            dontBuild = true;
+
+            installPhase = ''
+              runHook preInstall
+
+              mkdir -p "$out"
+              cp -r . "$out"/
+
+              runHook postInstall
+            '';
+          };
         }
       );
 
