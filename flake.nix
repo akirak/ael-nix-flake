@@ -24,6 +24,8 @@
             src = inputs.ael;
             version = "0.3.0";
           };
+
+          ael-skills = pkgs.copyPathToStore (inputs.ael + "/skills");
         }
       );
 
