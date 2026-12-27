@@ -1,0 +1,42 @@
+{
+  "nodes": {
+    "ael": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797384788,
+        "narHash": "sha256-0IR37Zt+51IN4rJK8VQtdYVilp21UiQvlxQtH3q+0x4=",
+        "owner": "0xff-ai",
+        "repo": "ael",
+        "rev": "0ee06248112b6f8848597217abcb0786a64885ff",
+        "type": "github"
+      },
+      "original": {
+        "owner": "0xff-ai",
+        "ref": "v0.3.0",
+        "repo": "ael",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1798263493,
+        "narHash": "sha256-9Dq2kXFTMP0NRAIMPKDtOyJBb7jVfp2XY1SnJJqWc7g=",
+        "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1152040.dc6ea0273c33/nixexprs.tar.zst"
+      },
+      "original": {
+        "id": "nixpkgs",
+        "type": "indirect"
+      }
+    },
+    "root": {
+      "inputs": {
+        "ael": "ael",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
